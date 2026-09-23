@@ -1,3 +1,5 @@
 Started trying to navigate CaseLinker. The goal is to help Mrinaal sift through data and find duplications, errors, etc. There is much that I do not know about how this works, but I am learning what I can. 
 I have begun going through the CaseLinker GitHub page. I was able to successfully clone the repo and am running Claude on it now.
 I ran an initial investigation on duplicated data and Claude came out with some interesting results. I do not know what they mean or if they will help resolve some of the issues we are working on, but I am sending Mrinaal the information I found. 
+
+* Successfully created an issue (#16) with what I found previously. I also looked into the overlap between state pulls and NCMEC aggregate pulls. I added what was found with this new additional information and commented to issue #16. 
