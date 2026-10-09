@@ -9,3 +9,15 @@
 2. Some specifications were sent ahead of time and I worked with Claude agent to tackle them. 
 3. We made quite a lot of headway. We managed to create a couple of scripts to sort and label pdfs, created a csv, found and identified duplicates, and put together a file with all the information. 
 4. I ran out of time, but I need to review the information before officially doing a pull request.
+
+## October 9, 2026
+1. I received an email from Mrinaal laying out some information about
+* What was built
+* What was collected
+* Deliverables
+2. The deliverables are as follows:
+* Red-team and quality assure the collector. Try to break it. Check that a saved record matches the source it claims, that provenance is present where the docs say it is, and that PACER is not purchased unless --charge-pacer and --max-spend are set.
+* Reproduce the corpus locally from the public JSONL files in data/collected/public/. Document what worked, what blocked you, and any gap between those files and a rerun.
+* Write the findings on this issue.
+
+* I have worked with Claude on this topic and received some feedback but am uncertain about submitting it. I want to run my own tests first.
