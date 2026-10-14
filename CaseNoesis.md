@@ -20,4 +20,10 @@
 * Reproduce the corpus locally from the public JSONL files in data/collected/public/. Document what worked, what blocked you, and any gap between those files and a rerun.
 * Write the findings on this issue.
 
-* I have worked with Claude on this topic and received some feedback but am uncertain about submitting it. I want to run my own tests first.
+* I have worked with Claude on this topic and received some feedback, but I am uncertain about submitting it. I want to run my own tests first.
+
+## October 14, 2026
+* I went through and reproduced everything that Claude caught using Python. I am not well-versed in Python, but I was able to reproduce each test with some internet help. I posted my findings to Mrinaal. 
+* I decided to see if anything else could be an issue and found two interesting issues:
+1. ECF was not blocked, but Pacer was ('Electronic Case Files' is similar to Pacer, but is the court's system behind Pacer).
+2. Windows path escape (I think Mrinaal uses a Mac, so this wouldn't necessarily be an issue he would come across-we'll see!)
