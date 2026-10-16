@@ -29,6 +29,6 @@
 2. Windows path escape (I think Mrinaal uses a Mac, so this wouldn't necessarily be an issue he would come across-we'll see!)
 
 ## October 16, 2026
-* On my branch of casenoesis, I worked on the labeling-rule fix and its test. I also fixed and tested the rename-script saftey.
-* Reran the labeler, and tracked down missing cyber manifest.
+* On my branch of casenoesis, I worked on the labeling-rule fix and its test. I also fixed and tested the rename-script safety.
+* Reran the labeller, and tracked down the missing cyber manifest.
 * Added Addendum 3 to issue: M9, the SSRF finding which Claude helped me confirm on Windows.
